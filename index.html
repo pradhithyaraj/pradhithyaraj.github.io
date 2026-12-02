@@ -3,14 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adhi — AI × Design</title>
+<title>APR — Portfolio · Data Science, NLP &amp; AI</title>
+<meta name="description" content="Portfolio of Adhithyaraj Pandikasalamadom Raju, MSc NLP student at Universität Trier: data analysis, machine learning, NLP and product design. Open to Werkstudent roles in Germany.">
+<meta name="theme-color" content="#1a73ff">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="APR — Portfolio of Adhithyaraj Pandikasalamadom Raju">
+<meta property="og:description" content="Data science, NLP and AI, with product design. Open to Werkstudent roles in Germany.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pradhithyaraj.github.io/">
 <script>
 /* set theme before first paint: saved choice → host's choice → dark */
 (function(){var r=document.documentElement,s=null;try{s=localStorage.getItem('adhi-theme')}catch(e){}if(s)r.setAttribute('data-theme',s);else if(!r.getAttribute('data-theme'))r.setAttribute('data-theme','dark');})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a launch page for an AI product where the product is Adhi — quiet, precise, editor-native
    IDEA: a design tool and a code editor at once: Figma cursors, layers, selection handles, slash commands, JSON output
@@ -53,11 +61,11 @@ p{margin:0 0 14px;max-width:62ch}
 .btn.p:hover::after,.btn.blue:hover::after{translate:120% 0}
 .dots{background-image:radial-gradient(var(--line2) 1px,transparent 1.2px);background-size:16px 16px}
 /* nav */
-nav.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:background .35s}
+nav.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:background .35s}
 nav.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:12px max(5vw,16px);max-width:1440px}
 .logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;text-decoration:none;letter-spacing:-.03em}
-.logo i{flex:none;width:34px;height:34px;border-radius:10px;background:var(--ink);display:grid;place-items:center;transition:background .35s}
-.logo i::after{content:"A";font:700 17px "Geist Mono",monospace;font-style:normal;color:var(--bg)}
+.logo svg{flex:none;width:36px;height:36px;display:block;border-radius:10px;box-shadow:0 4px 14px -4px rgba(26,115,255,.55)}
+.logo small{font:500 11px "Geist Mono",monospace;color:var(--mute2);letter-spacing:.06em;margin-inline-start:-4px;align-self:flex-end;padding-bottom:4px}
 .links{display:flex;gap:30px}
 .links a{text-decoration:none;color:var(--mute);font-size:16px;min-height:44px;display:inline-flex;align-items:center;transition:color .2s}
 .links a:hover{color:var(--ink)}
@@ -158,7 +166,7 @@ tr.bad td{background:color-mix(in srgb,var(--red) 9%,transparent)}
 /* slash wall */
 .wall{position:relative;border:1px solid var(--line);border-radius:30px;padding:clamp(28px,4vw,52px) 0;background:var(--bg2);overflow:hidden}
 .wall .rows{display:grid;gap:18px;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.wall .row{display:flex;gap:18px;width:max-content;animation:mq var(--sp,50s) linear infinite}
+.wall .row{display:flex;gap:18px;width:max-content;animation:mq var(--sp,50s) linear infinite;will-change:transform}
 .wall .row:nth-child(even){animation-direction:reverse}
 .wall:hover .row{animation-play-state:paused}
 .cmd{font:400 clamp(15px,1.5vw,19px) "Geist Mono",monospace;padding:14px 26px;border-radius:16px;border:1px solid var(--line2);background:var(--card);color:var(--mute);white-space:nowrap;transition:color .5s,border-color .5s,box-shadow .5s,background .5s}
@@ -175,24 +183,24 @@ tr.bad td{background:color-mix(in srgb,var(--red) 9%,transparent)}
 .pt p{margin:8px 0 0;color:var(--mute)}
 /* devices */
 .dev{position:relative;border-radius:28px;border:1px solid var(--line);padding:clamp(24px,4vw,56px) clamp(16px,3vw,40px) 0;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,2vw,24px);min-height:380px;margin-top:clamp(40px,6vw,72px);background-color:var(--bg2)}
-.dev::before{content:"";position:absolute;inset:auto 10% -40% 10%;height:80%;background:radial-gradient(closest-side,color-mix(in srgb,var(--y) 50%,transparent),transparent);z-index:0}
+.dev::before{content:"";position:absolute;inset:auto 10% -40% 10%;height:80%;background:radial-gradient(closest-side,rgba(111,75,255,.45),transparent);z-index:0}
 .scr{position:relative;z-index:1;background:#0b0b0c;border-radius:14px 14px 0 0;padding:8px 8px 0;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);border:1px solid #2a2a30;will-change:transform}
 .scr.ph{border-radius:24px;padding:8px;width:min(150px,24%);align-self:center;margin-bottom:24px}
 .scr.tb2{width:min(260px,30%)}
 .scr.dk{width:min(560px,54%)}
-.site{background:#ffd43b;border-radius:8px 8px 0 0;aspect-ratio:16/10;display:flex;flex-direction:column;padding:8% 7%;color:#0b0c10;overflow:hidden}
+.site{background:radial-gradient(120% 80% at 50% -10%,rgba(111,75,255,.35),transparent 60%),#0d0d0d;border-radius:8px 8px 0 0;aspect-ratio:16/10;display:flex;flex-direction:column;padding:8% 7%;color:#fff;overflow:hidden}
 .scr.ph .site{border-radius:16px;aspect-ratio:9/18}.scr.tb2 .site{aspect-ratio:4/5}
-.site b{font:700 clamp(22px,4.4vw,56px)/.9 Geist,sans-serif;letter-spacing:-.06em}
-.scr.ph .site b{font-size:clamp(13px,2.3vw,30px)}.scr.tb2 .site b{font-size:clamp(18px,3.4vw,44px)}
-.site .ln{height:6px;border-radius:3px;background:#0b0c10;opacity:.2;margin-top:8%;width:70%}.site .ln+.ln{margin-top:5%;width:50%}
-.site .bt{margin-top:auto;align-self:flex-start;background:#0b0c10;color:#fff;border-radius:999px;font-size:clamp(7px,.9vw,11px);padding:4% 9%;font-weight:600}
+.site b{display:block;width:62%}.site b .zl{width:100%;height:auto;display:block}.site small{font:400 clamp(6px,.85vw,11px)/1.3 "Cal Sans",Geist,sans-serif;margin-top:6%;color:#fff}.site small em{font-style:normal;color:#8f75ff}
+.scr.ph .site b{width:90%}.scr.tb2 .site b{width:80%}
+.site .ln{height:6px;border-radius:3px;background:#fff;opacity:.14;margin-top:8%;width:70%}.site .ln+.ln{margin-top:5%;width:50%}
+.site .bt{margin-top:auto;align-self:flex-start;background:#6f4bff;color:#fff;border-radius:999px;font-size:clamp(7px,.9vw,11px);padding:clamp(3px,.6vw,7px) clamp(8px,1.3vw,16px);font-weight:600}
 .subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .subs p{color:var(--mute);margin:6px 0 0}
 /* work */
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .wk{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
 .wk .vis{aspect-ratio:16/9;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.wk .vis svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.wk .vis svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .wk:hover .vis svg{transform:scale(1.05)}
 .wk .body{padding:24px;display:flex;flex-direction:column;flex:1}
 .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
@@ -209,6 +217,9 @@ tr.bad td{background:color-mix(in srgb,var(--red) 9%,transparent)}
 .big{font-size:clamp(42px,5.4vw,66px);font-weight:600;letter-spacing:-.05em;line-height:1;margin:16px 0 12px}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .ticks li{display:flex;gap:12px;align-items:flex-start}
+.offer{gap:16px}.offer li span{color:var(--mute);font-size:15px;line-height:1.5}.offer li b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin-bottom:2px}
+.avail .role{font-weight:500;font-size:clamp(16px,1.6vw,19px);letter-spacing:-.01em;margin:-2px 0 14px;color:var(--ink)}
+.kit{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 22px}.kit span{font-size:12.5px;font-weight:500;padding:5px 10px;border-radius:999px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink)}
 .ticks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:6px;background:var(--b) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E")}
 /* faq */
 .faq{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
@@ -226,6 +237,7 @@ details p{color:var(--mute);padding-bottom:22px;margin:0}
 .close p{color:#a1a1aa;margin-inline:auto}
 .close .btn{border-color:#3a3a42}
 .close .btn.p{background:#ececee;color:#0a0a0b}
+.close .btn:not(.blue):not(.p){background:#17171b;color:#f4f4f5;border-color:#33374a}
 .close .cur{display:block}
 .metal{background:linear-gradient(100deg,#8d95aa 0%,#fff 18%,#5d6579 34%,#eef1f8 50%,#737c92 66%,#fff 82%,#8d95aa 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
 @keyframes sheen{to{background-position:-250% 0}}
@@ -236,19 +248,19 @@ footer a,footer li{display:block;color:var(--mute);text-decoration:none;font-siz
 footer ul{list-style:none;margin:0;padding:0}
 footer a:hover{color:var(--ink)}
 .copy{max-width:1200px;margin:32px auto 0;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--mute2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-/* beam border */
-@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
-.beam{position:relative}
-.beam::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;z-index:3;background:conic-gradient(from var(--a),transparent 0 62%,color-mix(in srgb,var(--b) 70%,transparent) 76%,#7fb0ff 84%,#fff 88%,transparent 94%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 5s linear infinite}
-@keyframes spin{to{--a:360deg}}
+/* beam border: a rotating light layer behind a 1.5px ring (GPU-composited) */
+.beam{position:relative;isolation:isolate;overflow:hidden;background:transparent!important}
+.beam::before{content:"";position:absolute;left:50%;top:50%;width:170%;aspect-ratio:1;translate:-50% -50%;z-index:-2;background:conic-gradient(from 0deg,transparent 0 68%,color-mix(in srgb,var(--b) 65%,transparent) 80%,#9ec5ff 87%,transparent 94%);animation:rot 7s linear infinite;will-change:transform}
+.beam::after{content:"";position:absolute;inset:1.5px;z-index:-1;border-radius:inherit;background:var(--card)}
+@keyframes rot{to{transform:rotate(360deg)}}
 /* motion */
-.w{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(.35em);animation:wIn 1s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*80ms + 150ms)}
+.w{display:inline-block;opacity:0;filter:blur(6px);transform:translateY(.3em);animation:wIn .9s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--i)*80ms + 150ms)}
 @keyframes wIn{to{opacity:1;filter:blur(0);transform:none}}
-.fi{opacity:0;filter:blur(8px);translate:0 14px;animation:fIn .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0ms)}
-@keyframes fIn{to{opacity:1;filter:blur(0);translate:0 0}}
-.rv{opacity:0;translate:0 26px;filter:blur(8px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1),filter .9s}
-.rv.on{opacity:1;translate:0 0;filter:blur(0)}
-.spot{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s,background .35s}
+.fi{opacity:0;translate:0 12px;animation:fIn .8s cubic-bezier(.22,1,.36,1) forwards;animation-delay:var(--d,0ms)}
+@keyframes fIn{to{opacity:1;translate:0 0}}
+.rv{opacity:0;translate:0 22px;transition:opacity .8s cubic-bezier(.22,1,.36,1),translate .8s cubic-bezier(.22,1,.36,1)}
+.rv.on{opacity:1;translate:0 0}
+.spot{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s,background .35s}
 .spot::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--b) 14%,transparent),transparent 60%)}
 .spot:hover::after{opacity:1}
 .spot:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--b) 40%,var(--line))}
@@ -290,7 +302,7 @@ footer a:hover{color:var(--ink)}
 @media(max-width:860px){.pbody{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.cols{grid-template-columns:minmax(0,1fr)}.pcode pre.code{font-size:11.5px}}
 /* scripted cursors */
-.cur{position:absolute;top:0;left:0;z-index:6;pointer-events:none;text-align:left;width:max-content;animation:none;transform:translate(var(--cx,-200px),var(--cy,-200px));transition:transform var(--t,1.4s) cubic-bezier(.45,.05,.2,1),opacity .4s;will-change:transform}
+.cur{position:absolute;top:0;left:0;z-index:6;pointer-events:none;text-align:left;width:max-content;animation:none;transform:translate3d(var(--cx,-200px),var(--cy,-200px),0);transition:transform var(--t,1.4s) cubic-bezier(.65,0,.35,1),opacity .4s;will-change:transform}
 .cur.off{opacity:0}
 .cur b{transition:background .3s}
 .cur b.pop{animation:pop .35s cubic-bezier(.2,.9,.3,1.4)}
@@ -301,6 +313,13 @@ footer a:hover{color:var(--ink)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--b) 70%,transparent);scale:.96}40%{scale:1}100%{box-shadow:0 0 0 16px transparent}}
 .close .cta{position:relative}
 @media(max-width:720px){.cur.m-hide{display:none}}
+@media(max-width:560px){.logo{font-size:17px}
+  .avail2 .loc{display:none}
+  .cta{display:flex;flex-wrap:wrap;gap:10px}
+  .cta>a,.cta>button,.cta [data-links]>a{flex:1 1 calc(50% - 5px);justify-content:center;min-width:0}
+
+  .copy{flex-direction:column;gap:4px}
+}
 /* name, linkedin, domains */
 .who{display:inline-flex;align-items:center;gap:14px;text-align:start;margin-bottom:26px;padding:8px 18px 8px 8px;border:1px solid var(--line2);border-radius:999px;background:color-mix(in srgb,var(--bg2) 80%,transparent);backdrop-filter:blur(6px)}
 .who .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#1a73ff,#8b5cf6);color:#fff;font:600 16px Geist,sans-serif;flex:none}
@@ -334,7 +353,7 @@ footer a:hover{color:var(--ink)}
 .hero{text-align:left}
 .hwrap{max-width:1360px}
 .hgrid{display:grid;grid-template-columns:250px minmax(0,1fr) 320px;gap:clamp(18px,2.4vw,36px);align-items:start}
-.panel{border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--bg2) 92%,transparent);backdrop-filter:blur(8px);position:relative;z-index:2}
+.panel{border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--bg2) 97%,transparent);position:relative;z-index:2}
 .phd{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);font-size:13px}
 .phd.sub2{border-top:1px solid var(--line);border-bottom:0;padding-bottom:4px;color:var(--mute)}
 .lyrs{padding:6px 8px}
@@ -347,8 +366,9 @@ footer a:hover{color:var(--ink)}
 .lyrs a:focus-visible,.lyrs button:focus-visible{outline:2px solid var(--b)}
 .hmid{padding-top:4px;min-width:0}
 .avail2{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line2);border-radius:999px;padding:7px 16px;font-size:15.5px;background:var(--bg2)}
-.gdot{width:9px;height:9px;border-radius:50%;background:#16b35a;box-shadow:0 0 0 0 rgba(22,179,90,.6);animation:gd 2s infinite}
-@keyframes gd{70%{box-shadow:0 0 0 8px rgba(22,179,90,0)}}
+.gdot{position:relative;width:9px;height:9px;border-radius:50%;background:#16b35a}
+.gdot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#16b35a;animation:gd 2.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes gd{from{transform:scale(1);opacity:.6}to{transform:scale(2.6);opacity:0}}
 .slab{color:var(--b);font-size:13.5px;margin:30px 0 6px}
 .nameSel{position:relative;border:1.5px solid var(--b);padding:6px 14px 10px;margin-bottom:46px}
 .nameSel .hdl{width:9px;height:9px}
@@ -370,6 +390,29 @@ footer a:hover{color:var(--ink)}
 @keyframes flash{0%,40%{box-shadow:0 0 0 3px var(--b)}100%{box-shadow:0 0 0 0 transparent}}
 @media(max-width:1180px){.hgrid{grid-template-columns:minmax(0,1fr) 320px}.lyr{grid-column:1/-1;order:3}.lyrs#lyrs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.hero h1{font-size:clamp(30px,9vw,52px)}.hgrid{grid-template-columns:minmax(0,1fr)}.q30{order:2}.lyrs#lyrs{grid-template-columns:minmax(0,1fr)}}
+/* ask-my-portfolio (typing box + board) */
+.askbox{max-width:1000px;margin:0 auto}
+.prompt2{display:flex;align-items:center;gap:12px;max-width:640px;margin:0 auto 22px;border:1px solid var(--line2);border-radius:16px;background:var(--card);padding:14px 14px 14px 18px;box-shadow:0 20px 50px -30px var(--glow)}
+.ptext2{flex:1;min-height:26px;font-size:16.5px;text-align:start}
+.ptext2 .pre{color:var(--b);margin-inline-end:4px}
+.car2{display:inline-block;width:1.5px;height:1.1em;background:var(--b);vertical-align:-2px;margin-left:1px;animation:car2 1s steps(1) infinite}
+@keyframes car2{50%{opacity:0}}
+.go2{width:36px;height:36px;border-radius:10px;background:var(--btn1);color:var(--btn1t);display:grid;place-items:center;flex:none;transition:transform .2s}
+.go2 svg{width:16px;height:16px}.go2.fire{transform:scale(.86)}
+.kb2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:start}
+.col2{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:12px}
+.col2 h4{margin:2px 4px 10px;font-size:14.5px;font-weight:600;display:flex;align-items:center;gap:8px}
+.col2 h4 i{width:11px;height:11px;border-radius:50%;border:2px solid var(--c)}
+.col2 h4 small{color:var(--mute);font-weight:500}
+.kc2{display:block;text-decoration:none;border:1px solid var(--line);border-radius:12px;background:var(--sunk);padding:11px 12px;margin-bottom:8px;transition:border-color .35s,box-shadow .35s,transform .35s}
+.kc2:last-child{margin-bottom:0}
+.kc2:hover{border-color:var(--line2)}
+.kc2.hit{border-color:var(--b);box-shadow:0 0 0 1px var(--b),0 12px 30px -12px var(--glow);transform:translateY(-2px)}
+.kc2 b{display:block;font-weight:600;font-size:14.5px}
+.kc2 small{display:block;color:var(--mute);font-size:13px;margin:2px 0 8px}
+.kc2 .cps{display:flex;flex-wrap:wrap;gap:5px}
+.kc2 .cps span{font:500 11px "Geist Mono",monospace;border:1px solid var(--line2);border-radius:6px;padding:1px 7px;color:var(--mute)}
+@media(max-width:760px){.kb2{grid-template-columns:minmax(0,1fr)}}
 /* hero frames */
 .ftabs{display:none;gap:6px;margin-bottom:12px;flex-wrap:wrap}
 .ftabs button{font:500 13px Geist,sans-serif;border:1px solid var(--line2);background:var(--bg2);color:var(--mute);border-radius:999px;padding:0 12px;min-height:34px;cursor:pointer}
@@ -380,20 +423,20 @@ footer a:hover{color:var(--ink)}
 .tree button:hover{background:var(--sunk)}
 .tree button.sel{background:var(--b);color:#fff}.tree button.sel::before{border-color:#fff}
 .tree button:focus-visible{outline:2px solid var(--b)}
-.fv{animation:fvIn .5s cubic-bezier(.2,.7,.2,1)}
+.fv{animation:fvIn .5s cubic-bezier(.22,1,.36,1)}
 .fv[hidden]{display:none}
 @keyframes fvIn{from{opacity:0;filter:blur(8px);transform:scale(.98)}}
 .frame{padding:0;overflow:visible}
-.sy{background:#ffd43b;color:#0b0c10;border-radius:14px;padding:18px 22px 22px;min-height:290px;display:flex;flex-direction:column}
+.sy{background:radial-gradient(90% 70% at 50% -20%,rgba(111,75,255,.32),transparent 65%),#0d0d0d;color:#fff;border:1px solid #26262c;border-radius:14px;padding:18px 22px 22px;min-height:290px;display:flex;flex-direction:column}
 .synav{display:flex;align-items:center;gap:16px;font-size:13px}
-.synav b{font-size:20px;letter-spacing:-.05em;margin-inline-end:auto}
-.synav i,.syb i{font-style:normal;background:#0b0c10;color:#fff;border-radius:999px;padding:5px 12px;font-weight:600}
-.syh{font-weight:700;font-size:clamp(32px,4.4vw,54px);letter-spacing:-.06em;line-height:.92;margin:26px 0 10px}
+.synav b{margin-inline-end:auto;display:flex}.synav .zl{height:20px;width:auto;display:block}.synav span{opacity:.7}.sylab{font-size:12px;opacity:.6;margin-top:22px}
+.synav i,.syb i{font-style:normal;background:#6f4bff;color:#fff;border-radius:999px;padding:5px 12px;font-weight:600}
+.syh{font:400 clamp(28px,3.8vw,48px)/1 "Cal Sans",Geist,sans-serif;letter-spacing:-.02em;margin:8px 0 10px}.syh em{font-style:normal;color:#8f75ff}
 .sys{font-size:15px;opacity:.75}
 .syb{display:flex;gap:10px;margin-top:16px;font-size:13px;align-items:center}
-.syb span{border:1.5px solid #0b0c10;border-radius:999px;padding:4px 12px;font-weight:600}
+.syb span{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-weight:600}
 .syt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:auto;padding-top:18px}
-.syt span{background:rgba(11,12,16,.08);border-radius:10px;padding:14px 10px;font-weight:600;font-size:13px}
+.syt span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:14px 10px;font-weight:600;font-size:13px}
 .db{background:var(--bg2);border-radius:14px;padding:20px;min-height:290px;display:flex;flex-direction:column}
 .dbh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 .dbh span{font-size:11px;color:var(--mute2);border:1px solid var(--line);border-radius:6px;padding:1px 7px}
@@ -402,7 +445,7 @@ footer a:hover{color:var(--ink)}
 .kpi span{display:block;font-size:12px;color:var(--mute)}
 .kpi b{font-size:clamp(18px,2vw,24px);letter-spacing:-.03em}
 .bars{flex:1;display:flex;align-items:flex-end;gap:8px;margin-top:16px;min-height:110px;border-bottom:1px solid var(--line)}
-.bars i{flex:1;height:var(--h);background:linear-gradient(var(--b),color-mix(in srgb,var(--b) 50%,transparent));border-radius:5px 5px 0 0;transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.bars i{flex:1;height:var(--h);background:linear-gradient(var(--b),color-mix(in srgb,var(--b) 50%,transparent));border-radius:5px 5px 0 0;transform-origin:bottom;animation:grow .9s cubic-bezier(.22,1,.36,1) both}
 .bars i:nth-child(2){animation-delay:.05s}.bars i:nth-child(3){animation-delay:.1s}.bars i:nth-child(4){animation-delay:.15s}.bars i:nth-child(5){animation-delay:.2s}.bars i:nth-child(6){animation-delay:.25s}.bars i:nth-child(7){animation-delay:.3s}.bars i:nth-child(8){animation-delay:.35s}
 @keyframes grow{from{transform:scaleY(0)}}
 .bt2{background:var(--bg2);border-radius:14px;padding:20px;min-height:290px;display:flex;flex-direction:column;gap:10px}
@@ -422,15 +465,24 @@ footer a:hover{color:var(--ink)}
 @media(max-width:720px){.edb{grid-template-columns:minmax(0,1fr)}.ins{border-inline-start:0;border-top:1px solid var(--line)}.tb .hide,.chrome .hide{display:none}.work,.avail{grid-template-columns:minmax(0,1fr)}.avail .l{border-inline-end:0;border-bottom:1px solid var(--line)}.scr.tb2{display:none}.scr.dk{width:68%}.scr.ph{width:28%}.dev{min-height:260px}.hc1,.hc2{display:none}.tb .br{display:none}.cur b{font-size:13px}.nr .btn{padding:0 16px}}
 @media(max-width:520px){.stage table{font-size:13.5px}.stage td.n2{white-space:normal}.stage th,.stage td{padding:9px 5px}.cv{padding:28px 14px 44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.w,.fi,.rv{opacity:1;filter:none;transform:none;translate:0 0}pre.code span.l{opacity:1;translate:0 0}}
+
+@media(max-width:560px){
+  .syt span{font-size:11.5px;padding:12px 8px;overflow-wrap:anywhere}
+  #ftr.ftr{flex-wrap:nowrap;overflow-x:auto;padding:0 16px 6px;margin-inline:-16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #ftr.ftr::-webkit-scrollbar{display:none}
+  #ftr.ftr button{flex:none}
+  body footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+  body footer .wrap>div:first-child{grid-column:1/-1}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="zgr" gradientUnits="userSpaceOnUse" x1="288.5" y1="52" x2="338.5" y2="8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#6F4BFF"/></linearGradient><symbol id="aprmark" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1a73ff"/><path d="M42.22 29.55 A13 13 0 1 1 34.45 21.78" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><circle cx="44.14" cy="19.86" r="4.6" fill="#fff"/></symbol><symbol id="zlogo" viewBox="0 -2 347 92"><g fill="none" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31 L44 31 L8 72 L44 72" stroke="#fff"/><path d="M70 51.5 L114 51.5 A22 20.5 0 1 0 103.7 68.9" stroke="#fff"/><path d="M140 72 L140 47 Q140 31 160 31" stroke="#fff"/><path d="M186 8 L186 72" stroke="#fff"/><path d="M186 49 C186 38 194 31 204 31 C215 31 222 38 222 49 L222 72" stroke="#fff"/><path d="M272.06 31.3 A20.5 20.5 0 1 0 289.0 51.5" stroke="#fff"/><path d="M289.0 51.5 C289.0 42 292.5 36 300.5 34 L310.5 44 L333.5 15" stroke="url(#zgr)"/></g><path d="M339.7 7.2 L342.1 21.8 L324.9 8.2 Z" fill="#6F4BFF" stroke="#6F4BFF" stroke-width="4" stroke-linejoin="round"/></symbol></defs></svg>
 <nav class="top" aria-label="Main"><div class="wrap">
-  <a class="logo" href="#top"><i aria-hidden="true"></i>Adhithyaraj</a>
-  <div class="links"><a href="#work">Work</a><a href="#domains">Domains</a><a href="#skills">Skills</a><a href="#faq">FAQ</a></div>
+  <a class="logo" href="#top" aria-label="Adhithyaraj, back to top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#aprmark"/></svg>Adhithyaraj</a>
+  <div class="links"><a href="#ask">Ask</a><a href="#work">Work</a><a href="#domains">Domains</a><a href="#skills">Skills</a><a href="#faq">FAQ</a></div>
   <div class="nr">
     <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-    <a class="lib" href="https://www.linkedin.com/in/adhithyarajpr" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.35h-4v-4.74c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.83h-4z"/></svg><span>LinkedIn</span></a>
     <a class="btn blue" href="#hire">Hire me</a>
   </div>
 </div></nav>
@@ -438,10 +490,10 @@ footer a:hover{color:var(--ink)}
 <header class="band hero" id="top">
   <canvas id="glow" aria-hidden="true"></canvas>
   <div class="cursors" aria-hidden="true">
-    <div class="cur" data-actor="tok" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#1a73ff" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#1a73ff">tokenize</b></div>
-    <div class="cur m-hide" data-actor="pro" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#16b35a" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#16b35a">prototype</b></div>
-    <div class="cur y" data-actor="rev" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#ffb020" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#ffb020">review</b></div>
-    <div class="cur m-hide" data-actor="ext" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#8b5cf6" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#8b5cf6">/extract</b></div>
+    <div class="cur m-hide" data-actor="tok" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#1a73ff" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#1a73ff">NLP</b></div>
+    <div class="cur m-hide" data-actor="pro" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#16b35a" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#16b35a">Design</b></div>
+    <div class="cur y m-hide" data-actor="rev" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#ffb020" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#ffb020">Review</b></div>
+    <div class="cur m-hide" data-actor="ext" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#8b5cf6" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#8b5cf6">Data</b></div>
   </div>
   <div class="wrap hwrap">
     <div class="hgrid">
@@ -452,24 +504,24 @@ footer a:hover{color:var(--ink)}
         <div class="lyrs"><a href="#domains"><span>#</span>Domains<i>Page</i></a><a href="#skills"><span>#</span>Skills<i>Page</i></a><a href="#hire"><span>#</span>Contact<i>Page</i></a></div>
       </aside>
       <div class="hmid">
-        <div class="avail2 fi" style="--d:0ms"><span class="gdot" aria-hidden="true"></span>Open to Werkstudent roles · Trier / Remote</div>
+        <div class="avail2 fi" style="--d:0ms"><span class="gdot" aria-hidden="true"></span>Open to working-student roles<span class="loc"> · Trier / remote</span></div>
         <div class="slab mono fi" style="--d:100ms" aria-hidden="true">Text — Display</div>
         <div class="nameSel">
           <i class="hdl a"></i><i class="hdl b"></i><i class="hdl c"></i><i class="hdl d"></i>
           <h1 id="h1">Adhithyaraj Pandikasalamadom Raju</h1>
           <span class="fbadge mono" id="fbadge" aria-hidden="true">Geist Display · 88</span>
         </div>
-        <p class="sub fi" style="--d:650ms">Data science &amp; AI for fintech, healthcare and Germany's growing industries. AI that reads German and English, and design that ships.</p>
+        <p class="sub fi" style="--d:650ms">MSc NLP student at Universität Trier. I build machine-learning and language models for fintech, healthcare and industry, working with German and English data, and I design the interfaces that make them usable.</p>
         <div class="cta fi" style="--d:800ms"><a class="btn p" href="#work">See my work</a><button class="btn" type="button" data-copy>Copy email</button><a class="btn li" id="heroLi" href="https://www.linkedin.com/in/adhithyarajpr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.35h-4v-4.74c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.83h-4z"/></svg>LinkedIn</a></div>
       </div>
       <aside class="panel q30 fi" style="--d:650ms" aria-label="The 30-second version">
         <div class="phd"><span class="mono">The 30-second version</span><span class="mono mute">0:30 read</span></div>
         <dl>
-          <div><dt>Looking for</dt><dd>Werkstudent role in Data Science, AI or NLP</dd></div>
-          <div><dt>Focus</dt><dd>Fintech, healthcare, Germany's growing industries</dd></div>
+          <div><dt>Looking for</dt><dd>Working-student (Werkstudent) role in data science, AI or NLP</dd></div>
+          <div><dt>Focus</dt><dd>Fintech, healthcare and industry</dd></div>
           <div><dt>Experience</dt><dd>1 year in industry · 8 projects</dd></div>
-          <div><dt>Studying</dt><dd>MSc NLP, Universität Trier</dd></div>
-          <div><dt>Based in</dt><dd>Trier · remote OK</dd></div>
+          <div><dt>Studying</dt><dd>MSc Natural Language Processing, Universität Trier</dd></div>
+          <div><dt>Based in</dt><dd>Trier, Germany · open to remote</dd></div>
         </dl>
         <a class="btn p qbtn" id="heroContact" href="#hire">Get in touch</a>
         <a class="qli" href="https://www.linkedin.com/in/adhithyarajpr" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -481,7 +533,7 @@ footer a:hover{color:var(--ink)}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" class="hide"><path d="M9 6l6 6-6 6"/></svg>
-        <span class="url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>adhi.dev</span>
+        <span class="url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>pradhithyaraj.github.io</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="hide"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></svg>
       </div>
       <div class="ed">
@@ -511,11 +563,12 @@ footer a:hover{color:var(--ink)}
               <i class="hdl a"></i><i class="hdl b"></i><i class="hdl c"></i><i class="hdl d"></i><span class="dim" id="fdim">Frame · 1440 × 900</span>
               <div class="fv" data-v="syd">
                 <div class="sy">
-                  <div class="synav"><b>zerho</b><span>Games</span><span>Web</span><span>Growth</span><i>Notify me</i></div>
-                  <div class="syh">Launching soon.</div>
-                  <div class="sys">Games, websites and growth for brands.</div>
-                  <div class="syb"><i>Join the waitlist</i><span>About us</span></div>
-                  <div class="syt"><span>Games</span><span>Websites</span><span>Growth</span></div>
+                  <div class="synav"><b><svg class="zl" viewBox="0 -2 347 92" role="img" aria-label="zerho"><use href="#zlogo"/></svg></b><span>Works</span><span>Services</span><span>About</span><i>Contact</i></div>
+                  <div class="sylab">Digital growth studio</div>
+                  <div class="syh">Brands that win.<br><em>Growth that lasts.</em></div>
+                  <div class="sys">AI and automation, premium websites, custom software and games.</div>
+                  <div class="syb"><i>Start growing</i><span>Launching soon</span></div>
+                  <div class="syt"><span>AI &amp; Automation</span><span>Web &amp; Software</span><span>Games</span></div>
                 </div>
               </div>
               <div class="fv" data-v="dash" hidden>
@@ -542,7 +595,7 @@ footer a:hover{color:var(--ink)}
               <div class="prow"><span>Size</span><span class="fld" id="sW">W 1440</span><span class="fld" id="sH">H 900</span></div>
               <div class="prow"><span>Radius</span><span class="fld">14</span><span class="fld">Clip</span></div>
               <div class="sec">Fill</div>
-              <div class="prow"><span>Surface</span><span class="fld"><i class="sw" id="sSw"></i><span id="sFill">FFD43B</span></span><span class="fld">100%</span></div>
+              <div class="prow"><span>Surface</span><span class="fld"><i class="sw" id="sSw"></i><span id="sFill">0D0D0D</span></span><span class="fld">100%</span></div>
               <div class="prow"><span>Accent</span><span class="fld"><i class="sw" style="background:#1a73ff"></i>1A73FF</span><span class="fld">100%</span></div>
               <div class="sec">Text</div>
               <div class="prow"><span>Font</span><span class="fld">Geist</span><span class="fld" id="sFont">700 · 96</span></div>
@@ -556,10 +609,18 @@ footer a:hover{color:var(--ink)}
     </div>
   </div>
 </header>
-<p class="cap">Concept frames: the zerho page is a design concept, the dashboard uses sample data and the assistant is a prototype idea. Click a layer to switch.</p>
+<p class="cap">Frames: the zerho page uses the real zerho branding, the dashboard uses sample data and the assistant is a prototype concept. Select a layer to switch.</p>
 
+<section class="band" id="ask" style="padding-bottom:0"><div class="wrap">
+  <div class="hd center"><h2>Ask my portfolio</h2><p>Describe a task, and the project that addresses it is highlighted.</p></div>
+  <div class="askbox">
+    <div class="prompt2" aria-hidden="true"><div class="ptext2"><span class="mono pre">/ask</span> <span id="ptyped"></span><span class="car2"></span></div><span class="go2" id="pgo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div>
+    <div class="kb2" id="kb2" role="list" aria-label="Project board: in progress, shipped and experience"></div>
+    <p class="cap" style="margin-top:14px">Every card links to a real project.</p>
+  </div>
+</div></section>
 <section class="band" id="ba"><div class="wrap">
-  <div class="hd center"><h2>From raw data to decisions.</h2><p>How I build a pipeline, step by step, with real code from my e-commerce ETL project on GitHub.</p></div>
+  <div class="hd center"><h2>From raw data to decisions</h2><p>My end-to-end workflow, illustrated with code from my e-commerce ETL project on GitHub.</p></div>
   <div class="bat pipe">
     <div class="steps" role="tablist" aria-label="Pipeline steps">
       <button type="button" role="tab" class="stp" data-s="0"><span class="mono">01</span>Extract<i></i></button>
@@ -576,37 +637,37 @@ footer a:hover{color:var(--ink)}
 </div></section>
 
 <section class="band" id="skills" style="padding-top:0"><div class="wrap center">
-  <div class="hd"><h2>Skills, as commands.</h2><p>Pulled from my LinkedIn and the projects on my GitHub. Hover a command to see where I used it.</p></div>
+  <div class="hd"><h2>Skills and tools</h2><p>Drawn from my LinkedIn profile and GitHub projects. Hover over or tap a skill to see where I applied it.</p></div>
   <div class="wall" id="wall">
-    <div class="cur" data-actor="adhi" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#1a73ff" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#1a73ff">Adhi</b></div>
-    <div class="cur y m-hide" data-actor="rec" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#ffb020" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#ffb020">recruiter</b></div>
+    <div class="cur" data-actor="adhi" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#1a73ff" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#1a73ff">Adhithyaraj</b></div>
+    <div class="cur y m-hide" data-actor="rec" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#ffb020" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#ffb020">Recruiter</b></div>
     <div class="rows" id="rows"></div>
   </div>
   <p class="srcl" id="srcLine" aria-live="polite"></p>
-  <a class="more" href="https://github.com/pradhithyaraj" target="_blank" rel="noopener">See the code on GitHub <span aria-hidden="true">↗</span></a>
+  <a class="more" href="https://github.com/pradhithyaraj" target="_blank" rel="noopener">View all code on GitHub <span aria-hidden="true">↗</span></a>
 </div></section>
 
 <section class="band" id="design" style="padding-top:0"><div class="wrap">
-  <div class="hd center"><h2>Where AI meets design</h2><p>Most AI projects stop at the model. I care just as much about the screen a person actually uses.</p></div>
+  <div class="hd center"><h2>Where AI meets design</h2><p>An AI system is only as useful as its interface. I design how results are presented with the same care as the models behind them.</p></div>
   <div class="three">
-    <div class="pt"><div class="ic" aria-hidden="true">{ }</div><h3>Language understanding</h3><p>Extracting entities, comparing documents and building NLP pipelines that work in both German and English.</p></div>
-    <div class="pt"><div class="ic" aria-hidden="true">◫</div><h3>Interfaces for AI</h3><p>Designing how model output is shown so people can trust it: clear highlights, review flags and human-in-the-loop flows.</p></div>
-    <div class="pt"><div class="ic" aria-hidden="true">✦</div><h3>Brands &amp; websites</h3><p>UI/UX design and prototyping in Figma and Framer, and co-founding zerho, a brand for games, websites and brand growth.</p></div>
+    <div class="pt"><div class="ic" aria-hidden="true">{ }</div><h3>Language understanding</h3><p>Entity extraction, document comparison and NLP pipelines for German and English text.</p></div>
+    <div class="pt"><div class="ic" aria-hidden="true">◫</div><h3>Interfaces for AI</h3><p>Presenting model output so people can trust it: clear highlights, review flags and human-in-the-loop workflows.</p></div>
+    <div class="pt"><div class="ic" aria-hidden="true">✦</div><h3>Brand &amp; product design</h3><p>UI/UX design and prototyping in Figma and Framer. Co-founder of zerho, a digital growth studio for AI, websites, software and games.</p></div>
   </div>
-  <div class="dev dots" role="img" aria-label="The zerho website concept on desktop, tablet and phone">
-    <div class="scr dk"><div class="site"><b>zerho</b><div class="ln"></div><div class="ln"></div><span class="bt">Launching soon</span></div></div>
-    <div class="scr tb2"><div class="site"><b>zerho</b><div class="ln"></div><div class="ln"></div><span class="bt">Games</span></div></div>
-    <div class="scr ph"><div class="site"><b>zerho</b><div class="ln"></div><div class="ln"></div><span class="bt">Start</span></div></div>
+  <div class="dev dots" role="img" aria-label="The zerho website on desktop, tablet and phone, with the zerho logo and the tagline Brands that win. Growth that lasts.">
+    <div class="scr dk"><div class="site"><b><svg class="zl" viewBox="0 -2 347 92" role="img" aria-label="zerho"><use href="#zlogo"/></svg></b><small>Brands that win. <em>Growth that lasts.</em></small><span class="bt">Launching soon</span></div></div>
+    <div class="scr tb2"><div class="site"><b><svg class="zl" viewBox="0 -2 347 92" role="img" aria-label="zerho"><use href="#zlogo"/></svg></b><div class="ln"></div><div class="ln"></div><span class="bt">Games</span></div></div>
+    <div class="scr ph"><div class="site"><b><svg class="zl" viewBox="0 -2 347 92" role="img" aria-label="zerho"><use href="#zlogo"/></svg></b><div class="ln"></div><div class="ln"></div><span class="bt">Start</span></div></div>
   </div>
   <div class="subs">
-    <div><h3>Responsive by default</h3><p>Every layout is designed for desktop, tablet and phone from the start.</p></div>
-    <div><h3>Design systems</h3><p>Type, colour and spacing set once, so a brand stays consistent on every page.</p></div>
-    <div><h3>Light &amp; dark</h3><p>Interfaces that read well in both themes. Try the switch at the top of this page.</p></div>
+    <div><h3>Responsive by default</h3><p>Layouts designed for desktop, tablet and mobile from the outset.</p></div>
+    <div><h3>Design systems</h3><p>Typography, colour and spacing defined once, so a brand stays consistent on every page.</p></div>
+    <div><h3>Light &amp; dark</h3><p>Interfaces that stay legible in both themes, including this site.</p></div>
   </div>
 </div></section>
 
 <section class="band" id="work" style="padding-top:0"><div class="wrap">
-  <div class="hd" id="domains"><h2>Where I want to make an impact</h2><p>Fintech, healthcare and the industries where data and AI are growing in Germany. Pick a field to see the projects behind it.</p></div>
+  <div class="hd center" id="domains"><h2>Focus areas</h2><p>Fintech, healthcare and the industries where data and AI are growing in Germany. Select a field to see the related projects.</p></div>
   <div class="doms" id="doms"></div>
   <div class="ftr" id="ftr" role="group" aria-label="Filter projects"></div>
   <div class="work" id="workGrid"></div>
@@ -617,49 +678,51 @@ footer a:hover{color:var(--ink)}
     <div class="l">
       <span class="pill"><b>Open</b>Available now</span>
       <div class="big">Werkstudent</div>
-      <p class="mute">Part-time alongside my master's, in NLP, data science, AI, or product and web design for AI products.</p>
+      <div class="role">Data Science · NLP · AI</div>
+      <p class="mute">MSc NLP student at Universität Trier with a year of industry experience in machine learning and business intelligence. I turn raw data into models, insights and dashboards, and design the interfaces that make them usable.</p>
+      <div class="kit" aria-label="Core tools"><span>Python</span><span>SQL</span><span>pandas</span><span>scikit-learn</span><span>XGBoost</span><span>PyTorch</span><span>SHAP</span><span>Power BI</span><span>MongoDB</span><span>AWS</span><span>Figma</span><span>Framer</span></div>
       <div class="cta" style="justify-content:flex-start"><button class="btn p" type="button" data-copy>Copy email</button><span data-links style="display:contents"></span></div>
       <p class="mute" id="noEmail" style="font-size:14px;margin-top:14px"></p>
     </div>
     <div>
-      <h3 style="margin-bottom:18px">What you get</h3>
-      <ul class="ticks">
-        <li>NLP and ML work in Python and SQL, from data to working prototype</li>
-        <li>Text understanding in German and English</li>
-        <li>Clear dashboards and reports (Power BI)</li>
-        <li>Interfaces and prototypes designed in Figma and Framer</li>
-        <li>Based in Trier, open to remote across Germany</li>
-        <li>CV available in German</li>
+      <h3 style="margin-bottom:18px">What I bring</h3>
+      <ul class="ticks offer">
+        <li><span><b>Data analysis &amp; visualisation</b>Exploratory analysis, statistics and decision-ready dashboards and reports in Power BI.</span></li>
+        <li><span><b>Machine learning</b>Classification, regression and clustering with scikit-learn, XGBoost and LightGBM, explained with SHAP.</span></li>
+        <li><span><b>NLP for German and English</b>Text classification and information extraction, such as medication changes in clinical notes.</span></li>
+        <li><span><b>Data engineering</b>ETL pipelines in Python and SQL that turn raw tables into clean, analysis-ready data.</span></li>
+        <li><span><b>Product &amp; UI design</b>Interfaces and prototypes in Figma and Framer that make AI results clear to users.</span></li>
+        <li><span><b>Location &amp; documents</b>Based in Trier, open to remote work across Germany. CV in German on request.</span></li>
       </ul>
     </div>
   </div>
 </div></section>
 
 <section class="band" id="faq" style="padding-top:0"><div class="wrap">
-  <div class="hd center"><h2>Questions recruiters ask</h2></div>
+  <div class="hd center"><h2>Frequently asked questions</h2></div>
   <div class="faq">
-    <details><summary>What kind of role are you looking for?</summary><p>A Werkstudent or part-time role in NLP, data science or AI, or in product and web design for AI products, alongside my master's at Universität Trier.</p></details>
-    <details><summary>Where can you work?</summary><p>I'm based in Trier, Germany, and I'm open to on-site work in the region and to remote roles.</p></details>
+    <details><summary>What kind of role are you looking for?</summary><p>A working-student (Werkstudent) or part-time position in data science, NLP or AI, including product design for AI tools, alongside my master's at Universität Trier.</p></details>
+    <details><summary>Where can you work?</summary><p>I am based in Trier, Germany, and open to on-site work in the region as well as remote roles.</p></details>
     <details><summary>What is MedTrace AI?</summary><p>My flagship research project: a bilingual (German/English) prototype that reconciles medication information across clinical documents and flags discrepancies for human review.</p></details>
     <details><summary>Which industries interest you most?</summary><p>Fintech, healthcare and the industries where data and AI are growing in Germany: mobility, workforce analytics and e-commerce. My projects cover each of them, from bank marketing and clinical text to car pricing and employee attrition.</p></details>
-    <details><summary>Do you do design as well as data science?</summary><p>Yes. I do UI/UX design and prototyping in Figma and Framer, and I'm one of the co-founders of zerho, a brand for games, websites and brand growth that is launching soon. I bring that design side to AI work: how results are shown matters as much as the model.</p></details>
+    <details><summary>Do you do design as well as data science?</summary><p>Yes. I design interfaces and prototypes in Figma and Framer, and I am a co-founder of zerho, a digital growth studio for AI and automation, websites, custom software and games that is launching soon. I apply this to AI work: how results are presented matters as much as the model.</p></details>
     <details><summary>What's your industry experience?</summary><p>One year at Entri Elevate, building machine-learning models, data pipelines and Power BI dashboards with Python and SQL.</p></details>
-    <details><summary>Which certifications do you have?</summary><p>Certifications from AWS, Deloitte and British Airways.</p></details>
+    <details><summary>Which certifications do you have?</summary><p>I hold certifications from AWS, Deloitte and British Airways.</p></details>
   </div>
 </div></section>
 
 <section class="band" style="padding-block:0"><div class="wrap">
   <div class="close">
-    <div class="cur" data-actor="you" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#16b35a" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#16b35a">you</b></div>
-    <h2 class="metal">Let's build something people understand.</h2>
-    <p>Have an NLP problem, a dataset, or a product that needs a better interface? Let's talk.</p>
+    <div class="cur m-hide" data-actor="you" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2l15 7-6.5 2L9 18z" fill="#16b35a" stroke="#fff" stroke-width="1.2"/></svg><b style="background:#16b35a">You</b></div>
+    <h2 class="metal">Let's work together.</h2>
+    <p>Looking for support with NLP, data analysis or a product that needs a clearer interface? I would be glad to hear from you.</p>
     <div class="cta"><a class="btn blue" id="closeHire" href="#hire">Hire me</a><button class="btn p" type="button" data-copy>Copy email</button><span data-links style="display:contents"></span></div>
   </div>
 </div></section>
 
 <footer>
   <div class="wrap">
-    <div><a class="logo" href="#top"><i aria-hidden="true"></i>Adhi</a><p class="mute" style="margin-top:12px;font-size:15px">NLP student and designer, building AI that reads and interfaces people trust.</p></div>
+    <div><a class="logo" href="#top" aria-label="Adhithyaraj, back to top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#aprmark"/></svg>Adhithyaraj</a><p class="mute" style="margin-top:12px;font-size:15px">Data science, NLP and design: building AI that people can understand and trust.</p></div>
     <div><h4>Site</h4><a href="#work">Work</a><a href="#skills">Skills</a><a href="#faq">FAQ</a></div>
     <div><h4>Projects</h4><a href="#work">MedTrace AI</a><a href="#work">zerho</a><a href="#work">E-commerce ETL</a></div>
     <div><h4>Connect</h4><ul id="flinks"><li>Trier, Germany</li></ul></div>
@@ -693,20 +756,20 @@ footer a:hover{color:var(--ink)}
 
   /* ===== projects by domain ===== */
   const DOM = {
-    fin: { name: 'Fintech', c: '#16b35a', blurb: 'Customer and risk models for banking: predicting who will subscribe to a product, and why.' },
-    med: { name: 'Healthcare', c: '#e5384f', blurb: 'Clinical text and diagnostics: bilingual NLP and classifiers whose decisions can be checked.' },
-    de: { name: 'Germany’s data & AI growth', c: '#ffb020', blurb: 'Mobility, workforce analytics and e-commerce: the industries where I want to apply data science in Germany.' }
+    fin: { name: 'Fintech', c: '#16b35a', blurb: 'Customer models for banking that predict behaviour and explain the reasons behind it.' },
+    med: { name: 'Healthcare', c: '#e5384f', blurb: 'Clinical text and diagnostics: bilingual NLP and classifiers with verifiable decisions.' },
+    de: { name: 'Industry & mobility', c: '#ffb020', blurb: 'Mobility, workforce analytics and e-commerce: the sectors where I want to apply data science in Germany.' }
   };
   const GH = 'https://github.com/pradhithyaraj/';
   const PROJ = [
     { d: 'med', f: 'Healthcare', v: 'text', t: 'MedTrace AI', tags: ['clinical-nlp', 'de/en', 'research'], p: 'A bilingual (German/English) research prototype for medication reconciliation. It reads medication details across clinical documents and flags discrepancies between them for human review.', st: ['Status', 'Flagship · in progress'] },
     { d: 'fin', f: 'Fintech', v: 'roc', t: 'Bank Term Deposit Prediction', tags: ['banking', 'classification', 'lightgbm'], p: 'Predicts whether a bank customer will subscribe to a term deposit from marketing-campaign data. Compares Logistic Regression, Random Forest and LightGBM, with SMOTE to handle the imbalanced classes.', link: 'predict_deposit_subscription' },
-    { d: 'med', f: 'Healthcare', v: 'grid', t: 'Breast Cancer Classification', tags: ['diagnostics', 'classification', 'sklearn'], p: 'Compares five supervised models (Logistic Regression, Decision Tree, Random Forest, SVM, k-NN) on diagnostic data, with feature scaling and a clear evaluation of which algorithm performs best.', link: 'Breast-Cancer-Classification' },
-    { d: 'de', f: 'Industry & HR', v: 'bars', t: 'Employee Attrition Prediction', tags: ['people-analytics', 'xgboost', 'shap'], p: 'Predicts which employees are at risk of leaving, using the IBM HR Analytics data expanded to 10,000 rows. Logistic Regression, Random Forest and XGBoost, explained with SHAP so HR can see the reasons.', link: 'Predicting_Employee_Attrition' },
+    { d: 'med', f: 'Healthcare', v: 'grid', t: 'Breast Cancer Classification', tags: ['diagnostics', 'classification', 'sklearn'], p: 'Compares five supervised models (Logistic Regression, Decision Tree, Random Forest, SVM, k-NN) on diagnostic data, with feature scaling and a structured evaluation of which algorithm performs best.', link: 'Breast-Cancer-Classification' },
+    { d: 'de', f: 'Industry & HR', v: 'bars', t: 'Employee Attrition Prediction', tags: ['people-analytics', 'xgboost', 'shap'], p: 'Predicts which employees are at risk of leaving, using the IBM HR Analytics data expanded to 10,000 rows. Logistic Regression, Random Forest and XGBoost, explained with SHAP so HR teams can understand the drivers.', link: 'Predicting_Employee_Attrition' },
     { d: 'de', f: 'Industry & HR', v: 'scatter', t: 'Car Price Prediction', tags: ['automotive', 'regression', 'grid-search'], p: 'Compares five regression models to predict car prices. Gradient Boosting performed best after tuning; engine size, curb weight, horsepower, mileage and brand were the strongest price drivers.', link: 'Car-Price-Prediction' },
     { d: 'de', f: 'Data engineering', v: 'pipe', t: 'E-commerce ETL & Analytics', tags: ['etl', 'sqlite', 'shap'], p: 'End-to-end pipeline on the multi-table Olist e-commerce data: clean and join six tables, engineer delivery features, load analytics tables into SQLite and predict late deliveries with a Random Forest.', link: 'ecommerce-etl-analytics-pipeline' },
     { d: 'de', f: 'Data engineering', v: 'kpi', t: 'ML & BI at Entri Elevate', tags: ['industry', '1 year', 'power-bi'], p: 'A year in industry building machine-learning models and data pipelines in Python and SQL, and Power BI dashboards that turned the results into reports teams could use.', st: ['Role', 'Machine learning & data'] },
-    { d: null, f: 'Ventures', v: 'brand', t: 'zerho', tags: ['co-founder', 'games · web · growth'], p: 'I’m one of the co-founders of zerho, a brand that makes games, designs websites for other brands and helps them grow. I work on the brand and product design. Launching soon.', st: ['Status', 'Launching soon'] }
+    { d: null, f: 'Ventures', v: 'brand', t: 'zerho', tags: ['co-founder', 'digital growth studio'], p: 'Co-founder of zerho, a digital growth studio launching soon: AI and automation, premium websites, custom software, data analytics and game development for brands.', st: ['Status', 'Launching soon'] }
   ];
   const VIS = {
     text: c => `<rect width="400" height="225" fill="#0a0a0b"/><rect width="400" height="225" fill="${c}" opacity=".18"/><g transform="translate(70 40)"><rect width="260" height="150" rx="12" fill="#141416" stroke="#2e2e35"/><rect x="16" y="18" width="70" height="8" rx="4" fill="#7cb4ff"/><rect x="16" y="40" width="54" height="16" rx="5" fill="#1a73ff" opacity=".6"/><rect x="76" y="40" width="44" height="16" rx="5" fill="#ffb020" opacity=".7"/><rect x="126" y="40" width="80" height="16" rx="5" fill="#16b35a" opacity=".55"/><rect x="16" y="66" width="200" height="6" rx="3" fill="#2e2e35"/><rect x="16" y="80" width="160" height="6" rx="3" fill="#2e2e35"/><rect x="16" y="100" width="228" height="34" rx="9" fill="#ffb020"/><circle cx="34" cy="117" r="7" fill="${c}"/><rect x="50" y="112" width="120" height="6" rx="3" fill="#111" opacity=".6"/></g>`,
@@ -716,7 +779,7 @@ footer a:hover{color:var(--ink)}
     scatter: c => `<rect width="400" height="225" fill="#14110a"/><g transform="translate(60 30)"><path d="M0 160 H280 M0 0 V160" stroke="#3b3320"/>${Array.from({ length: 34 }, (_, i) => { const x = 8 + (i * 37) % 270, y = 150 - x * .48 + ((i * 53) % 34) - 17; return `<circle cx="${x}" cy="${Math.max(8, Math.min(152, y))}" r="4" fill="${c}" opacity=".75"/>`; }).join('')}<path d="M0 156 L280 22" stroke="#fff" stroke-width="2.5"/></g><text x="64" y="212" font-family="Geist Mono, monospace" font-size="9" fill="#d9b25c">horsepower → price</text>`,
     pipe: c => `<rect width="400" height="225" fill="#0d1a33"/><g font-family="Geist Mono, monospace" font-size="9" fill="#9fc2ff"><g transform="translate(26 62)"><rect width="74" height="100" rx="10" fill="#132748" stroke="#2a4a80"/><text x="10" y="18" fill="#fff">csv × 6</text>${[0,1,2,3,4].map(i => `<rect x="10" y="${28 + i * 13}" width="54" height="8" rx="3" fill="#1a73ff" opacity=".55"/>`).join('')}</g><path d="M104 112 H130" stroke="${c}" stroke-width="2" stroke-dasharray="4 4"/><g transform="translate(136 76)"><rect width="88" height="72" rx="10" fill="#132748" stroke="#2a4a80"/><text x="10" y="18" fill="#fff">transform</text><text x="10" y="36">join</text><text x="10" y="50">delay_days</text></g><path d="M228 112 H254" stroke="${c}" stroke-width="2" stroke-dasharray="4 4"/><g transform="translate(260 50)"><rect width="114" height="52" rx="10" fill="#132748" stroke="#2a4a80"/><text x="10" y="20" fill="#fff">sqlite</text><text x="10" y="38">tables</text></g><g transform="translate(260 112)"><rect width="114" height="58" rx="10" fill="#132748" stroke="#2a4a80"/><text x="10" y="20" fill="#fff">random forest</text><rect x="10" y="32" width="56" height="6" rx="3" fill="#16b35a"/><rect x="10" y="42" width="38" height="6" rx="3" fill="#16b35a" opacity=".6"/></g></g>`,
     kpi: c => `<rect width="400" height="225" fill="#e9eefc"/><g transform="translate(60 34)"><rect width="280" height="160" rx="12" fill="#fff" stroke="#d8def0"/><rect x="18" y="18" width="80" height="9" rx="4.5" fill="#0b0c10"/><g fill="#1a73ff"><rect x="18" y="80" width="22" height="60" rx="4"/><rect x="48" y="60" width="22" height="80" rx="4"/><rect x="78" y="96" width="22" height="44" rx="4" opacity=".45"/><rect x="108" y="50" width="22" height="90" rx="4"/><rect x="138" y="70" width="22" height="70" rx="4" opacity=".45"/></g><circle cx="222" cy="86" r="34" fill="none" stroke="#dbe3ff" stroke-width="14"/><path d="M222 52 A34 34 0 0 1 254 98" fill="none" stroke="${c}" stroke-width="14"/></g>`,
-    brand: c => `<rect width="400" height="225" fill="#ffd43b"/><text x="34" y="132" font-family="Geist, sans-serif" font-weight="700" font-size="92" letter-spacing="-6" fill="#0b0c10">zerho</text><rect x="38" y="152" width="112" height="26" rx="13" fill="#0b0c10"/><text x="52" y="169" font-family="Geist, sans-serif" font-weight="600" font-size="12" fill="#fff">launching soon</text><g transform="translate(286 150)"><rect width="80" height="52" rx="14" fill="#0b0c10"/><rect x="13" y="23" width="20" height="6" rx="2" fill="#fff"/><rect x="20" y="16" width="6" height="20" rx="2" fill="#fff"/><circle cx="56" cy="20" r="5" fill="#e5384f"/><circle cx="66" cy="32" r="5" fill="#1a73ff"/></g>`
+    brand: c => `<rect width="400" height="225" fill="#0d0d0d"/><radialGradient id="zbg" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#6F4BFF" stop-opacity=".35"/><stop offset="1" stop-color="#6F4BFF" stop-opacity="0"/></radialGradient><rect width="400" height="225" fill="url(#zbg)"/><use href="#zlogo" x="95" y="48" width="210" height="56"/><text x="200" y="140" text-anchor="middle" font-family="'Cal Sans', Geist, sans-serif" font-size="19" fill="#fff">Brands that win. <tspan fill="#8f75ff">Growth that lasts.</tspan></text><text x="200" y="172" text-anchor="middle" font-family="Geist, sans-serif" font-size="10.5" letter-spacing="2.4" fill="#8a8a92">DIGITAL GROWTH STUDIO</text>`
   };
   const colorOf = p => p.d ? DOM[p.d].c : '#8b5cf6';
   $('#workGrid').innerHTML = PROJ.map((p, i) => `<article class="wk" data-f="${esc(p.f)}" data-d="${p.d || ''}" style="--dc:${colorOf(p)}">
@@ -726,7 +789,7 @@ footer a:hover{color:var(--ink)}
         <div class="st">${p.link ? `<span class="mute">Code on GitHub</span><a class="gl" href="${GH + esc(p.link)}" target="_blank" rel="noopener">View repo ↗</a>` : `<span class="mute">${esc(p.st[0])}</span><b>${esc(p.st[1])}</b>`}</div></div></article>`).join('');
   const filters = ['All', 'Fintech', 'Healthcare', 'Industry & HR', 'Data engineering', 'Ventures'];
   $('#ftr').innerHTML = filters.map(f => `<button type="button" data-f="${esc(f)}" aria-pressed="${f === 'All'}">${esc(f)}<b>${f === 'All' ? PROJ.length : PROJ.filter(p => p.f === f).length}</b></button>`).join('');
-  $('#doms').innerHTML = Object.entries(DOM).map(([k, d]) => `<button type="button" class="dom" data-d="${k}" aria-pressed="false" style="--dc:${d.c}"><span class="dk">/${k === 'de' ? 'germany' : d.name.toLowerCase()}</span><h3>${esc(d.name)}</h3><p>${esc(d.blurb)}</p><span class="cnt">${(n => n + (n === 1 ? ' project' : ' projects'))(PROJ.filter(p => p.d === k).length)} →</span></button>`).join('');
+  $('#doms').innerHTML = Object.entries(DOM).map(([k, d]) => `<button type="button" class="dom" data-d="${k}" aria-pressed="false" style="--dc:${d.c}"><span class="dk">/${k === 'de' ? 'industry' : d.name.toLowerCase()}</span><h3>${esc(d.name)}</h3><p>${esc(d.blurb)}</p><span class="cnt">${(n => n + (n === 1 ? ' project' : ' projects'))(PROJ.filter(p => p.d === k).length)} →</span></button>`).join('');
   const applyFilter = (f, d) => {
     $$('#ftr button').forEach(b => b.setAttribute('aria-pressed', !d && b.dataset.f === f));
     $$('.dom').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === d));
@@ -753,6 +816,39 @@ footer a:hover{color:var(--ink)}
   const h1base = $('#h1');
   new ResizeObserver(sizeBadge).observe(h1base); sizeBadge();
 
+  /* ===== ask my portfolio: typewriter lights up the matching project ===== */
+  {
+    const COLS = [['In progress', 'var(--y)', ['MedTrace AI', 'zerho']], ['Shipped', 'var(--g)', ['Bank Term Deposit Prediction', 'Employee Attrition Prediction', 'E-commerce ETL & Analytics', 'Car Price Prediction', 'Breast Cancer Classification']], ['Experience', 'var(--b)', ['ML & BI at Entri Elevate']]];
+    const byT = Object.fromEntries(PROJ.map(p => [p.t, p]));
+    $('#kb2').innerHTML = COLS.map(([n, c, ts]) => `<div class="col2" style="--c:${c}"><h4><i></i>${n}<small>${ts.length}</small></h4>${ts.map(t => { const p = byT[t]; if (!p) return ''; const href = p.link ? GH + esc(p.link) : '#work'; return `<a class="kc2" role="listitem" data-t="${esc(t)}" href="${href}"${p.link ? ' target="_blank" rel="noopener"' : ''}><b>${esc(t)}</b><small>${esc(p.f)}</small><span class="cps">${p.tags.slice(0, 3).map(x => `<span>${esc(x)}</span>`).join('')}</span></a>`; }).join('')}</div>`).join('');
+    const PROMPTS = [
+      ['predict which bank customers will subscribe to a term deposit', 'Bank Term Deposit Prediction'],
+      ['flag dose changes between two German clinical notes', 'MedTrace AI'],
+      ['explain why employees leave, with SHAP', 'Employee Attrition Prediction'],
+      ['load six e-commerce tables into SQLite and predict late deliveries', 'E-commerce ETL & Analytics'],
+      ['estimate a car’s price from its specs', 'Car Price Prediction'],
+      ['compare five models on diagnostic data', 'Breast Cancer Classification'],
+      ['design the launch website for a digital growth studio', 'zerho']
+    ];
+    const typed = $('#ptyped'), go = $('#pgo'), box = $('#ask');
+    const light = t => $$('.kc2').forEach(k => k.classList.toggle('hit', k.dataset.t === t));
+    let seen = false;
+    new IntersectionObserver(es => { seen = es[0].isIntersecting; }, { threshold: .25 }).observe(box);
+    const wait = ms => new Promise(r => setTimeout(r, ms));
+    if (reduce) { typed.textContent = PROMPTS[0][0]; light(PROMPTS[0][1]); }
+    else (async () => {
+      for (let i = 0; ; i = (i + 1) % PROMPTS.length) {
+        while (!seen || document.hidden) await wait(400);
+        const [txt, t] = PROMPTS[i];
+        for (let n = 1; n <= txt.length; n++) { typed.textContent = txt.slice(0, n); await wait(26 + Math.random() * 30); }
+        await wait(300); go.classList.add('fire'); await wait(150); go.classList.remove('fire');
+        light(t); await wait(2600);
+        for (let n = txt.length; n >= 0; n -= 3) { typed.textContent = txt.slice(0, n); await wait(10); }
+        light(null); await wait(250);
+      }
+    })();
+  }
+
   /* theme switch */
   const modeFld = $('#modeFld');
   const syncMode = () => { modeFld.textContent = root.dataset.theme === 'light' ? 'Light' : 'Dark'; };
@@ -771,8 +867,8 @@ footer a:hover{color:var(--ink)}
   /* hero editor: three frames, matching code, auto-cycle */
   const K = t => `<span class="k">${t}</span>`, S = t => `<span class="s">${t}</span>`, N = t => `<span class="n">${t}</span>`, C = t => `<span class="cm">${t}</span>`;
   const FR = {
-    syd: { name: 'zerho · Home', note: 'website design · concept', dim: '1440 × 900', lang: 'Figma tokens', fill: 'FFD43B', font: '700 · 96', code: [
-      C('// zerho design tokens, exported from Figma'), '{', `  ${K('"color"')}: {`, `    ${K('"brand"')}: ${S('"#FFD43B"')},`, `    ${K('"ink"')}: ${S('"#0B0C10"')}`, '  },', `  ${K('"type"')}: {`, `    ${K('"display"')}: ${S('"Geist 700 / 96"')},`, `    ${K('"body"')}: ${S('"Geist 400 / 16"')}`, '  },', `  ${K('"radius"')}: { ${K('"button"')}: ${N('999')}, ${K('"card"')}: ${N('14')} }`, '}' ] },
+    syd: { name: 'zerho · Home', note: 'website design', dim: '1440 × 900', lang: 'Figma tokens', fill: '0D0D0D', font: 'Cal Sans · 76', code: [
+      C('// zerho design tokens, exported from Figma'), '{', `  ${K('"color"')}: {`, `    ${K('"accent"')}: ${S('"#6F4BFF"')},`, `    ${K('"background"')}: ${S('"#0D0D0D"')}`, '  },', `  ${K('"type"')}: {`, `    ${K('"display"')}: ${S('"Cal Sans 400 / 76"')},`, `    ${K('"body"')}: ${S('"Inter 400 / 16"')}`, '  },', `  ${K('"radius"')}: { ${K('"button"')}: ${N('999')}, ${K('"card"')}: ${N('14')} }`, '}' ] },
     dash: { name: 'Dashboard', note: 'data & reporting', dim: '1280 × 720', lang: 'SQL', fill: 'Auto', font: '600 · 24', code: [
       C('-- weekly report (sample data)'), `${K('SELECT')} week,`, `       ${K('COUNT')}(*) ${K('AS')} signups,`, `       ${K('COUNT')}(${K('DISTINCT')} user_id) ${K('AS')} active,`, `       ${K('AVG')}(score) ${K('AS')} avg_score`, `${K('FROM')} events`, `${K('WHERE')} week >= ${S("'2026-W40'")}`, `${K('GROUP BY')} week`, `${K('ORDER BY')} week;`, '', C('-- → Power BI: KPI tiles + trend') ] },
     bot: { name: 'Assistant', note: 'conversational AI · concept', dim: '390 × 844', lang: 'Python', fill: 'Auto', font: '400 · 15', code: [
@@ -822,7 +918,7 @@ footer a:hover{color:var(--ink)}
   const src = k => k.split(' ').map(x => P[x]).join(' · ');
   rows.innerHTML = ROWS.map((set, r) => `<div class="row" style="--sp:${52 + r * 7}s">${[...set, ...set].map(([c, k], i) => `<span class="cmd" data-src="${esc(src(k))}" title="Used in: ${esc(src(k))}"${i >= set.length ? ' aria-hidden="true"' : ''}>${esc(c)}</span>`).join('')}</div>`).join('');
   const all = $$('.cmd'), srcLine = $('#srcLine');
-  const say = c => { srcLine.innerHTML = `<b class="mono">${esc(c.textContent)}</b> <span>used in</span> ${esc(c.dataset.src)}`; };
+  const say = c => { srcLine.innerHTML = `<b class="mono">${esc(c.textContent)}</b> <span>applied in</span> ${esc(c.dataset.src)}`; };
   let hovering = false;
   const lightUp = () => {
     if (hovering) return;
@@ -838,7 +934,7 @@ footer a:hover{color:var(--ink)}
 
   /* scroll reveal with stagger */
   const rvEls = [];
-  ['.hd', '.bat', '.wall', '.three', '.dev', '.subs', '.doms', '.ftr', '.work', '.avail', '.faq', '.close'].forEach(sel => $$(sel).forEach(g => {
+  ['.hd', '.askbox', '.bat', '.wall', '.three', '.dev', '.subs', '.doms', '.ftr', '.work', '.avail', '.faq', '.close'].forEach(sel => $$(sel).forEach(g => {
     const kids = g.matches('.three,.subs,.work,.faq') ? [...g.children] : [g];
     kids.forEach((k, i) => { k.classList.add('rv'); k.style.transitionDelay = (i * 90) + 'ms'; rvEls.push(k); });
   }));
@@ -976,9 +1072,9 @@ shap.plots.beeswarm(shap_values)`,
     const setLabel = t => { if (lab.textContent === t) return; lab.textContent = t; lab.classList.remove('pop'); void lab.offsetWidth; lab.classList.add('pop'); };
     const place = (nx, ny, instant) => {
       const d = Math.hypot(nx - x, ny - y);
-      el.style.setProperty('--t', instant ? '0s' : Math.min(1.9, Math.max(.7, d / 520)) + 's');
+      el.style.setProperty('--t', instant ? '0s' : Math.min(2.2, Math.max(1, d / 450)) + 's');
       x = nx; y = ny; el.style.setProperty('--cx', (nx - 3) + 'px'); el.style.setProperty('--cy', (ny - 2) + 'px');
-      return instant ? 0 : Math.min(1900, Math.max(700, d / .52));
+      return instant ? 0 : Math.min(2200, Math.max(1000, d / .45));
     };
     const where = st => {
       const b = box.getBoundingClientRect();
@@ -991,7 +1087,7 @@ shap.plots.beeswarm(shap_values)`,
     /* a real visitor's pointer nearby makes the cursor say hi */
     box.addEventListener('pointermove', e => {
       const b = box.getBoundingClientRect();
-      if (Math.hypot(e.clientX - b.left - x, e.clientY - b.top - y) < 70 && Date.now() > mood) { mood = Date.now() + 2500; const keep = lab.textContent; setLabel('hi there!'); setTimeout(() => setLabel(keep), 1200); }
+      if (Math.hypot(e.clientX - b.left - x, e.clientY - b.top - y) < 70 && Date.now() > mood) { mood = Date.now() + 2500; const keep = lab.textContent; setLabel('Hello'); setTimeout(() => setLabel(keep), 1200); }
     });
     const first = where(steps[0]);
     if (first) place(first[0], first[1], true);
@@ -1019,53 +1115,53 @@ shap.plots.beeswarm(shap_values)`,
   const hot = n => () => { const h = $$('.wall .cmd.hot').filter(c => { const r = c.getBoundingClientRect(), w = $('#wall').getBoundingClientRect(); return r.left > w.left + 40 && r.right < w.right - 40; }); return h[n % Math.max(h.length, 1)] || null; };
   addEventListener('load', () => {
     actor('tok', [
-      { at: { x: .62, y: .06 }, label: 'tokenize', wait: 1800 },
-      { to: '#h1', fx: .55, fy: .35, label: 'that’s Adhi', wait: 1800 },
-      { to: '#lyrs button', fx: .6, fy: .6, label: 'flagship project', wait: 1600 },
-      { to: '.hero .cta .btn.p', label: 'see my work →', click: true, wait: 2200 },
-      { at: { x: .6, y: .07 }, label: 'tokenize', wait: 2600 }
+      { at: { x: .62, y: .06 }, label: 'NLP', wait: 1800 },
+      { to: '#h1', fx: .55, fy: .35, label: 'Profile', wait: 1800 },
+      { to: '#lyrs button', fx: .6, fy: .6, label: 'Flagship project', wait: 1600 },
+      { to: '.hero .cta .btn.p', label: 'View projects', click: true, wait: 2200 },
+      { at: { x: .6, y: .07 }, label: 'NLP', wait: 2600 }
     ]);
     actor('pro', [
-      { at: { x: .66, y: .3 }, label: 'prototype', wait: 2600 },
-      { to: '#heroContact', label: 'get in touch', click: true, wait: 2000 },
-      { to: '.tb .pub', fx: .6, fy: .7, label: 'publish', click: true, wait: 1800 },
-      { at: { x: .64, y: .32 }, label: 'prototype', wait: 2400 }
+      { at: { x: .66, y: .3 }, label: 'Design', wait: 2600 },
+      { to: '#heroContact', label: 'Get in touch', click: true, wait: 2000 },
+      { to: '.tb .pub', fx: .6, fy: .7, label: 'Publish', click: true, wait: 1800 },
+      { at: { x: .64, y: .32 }, label: 'Design', wait: 2400 }
     ]);
     actor('rev', [
-      { at: { x: .8, y: .5 }, label: 'review', wait: 3200 },
-      { to: '[data-f="dash"]', fx: .6, fy: .7, label: 'open dashboard', click: true, act: true, wait: 2400 },
-      { to: '.frame', fx: .82, fy: .3, label: 'nice numbers', wait: 2200 },
-      { to: '[data-f="bot"]', fx: .6, fy: .7, label: 'try assistant', click: true, act: true, wait: 2400 },
-      { to: '.frame', fx: .3, fy: .75, label: 'reads German', wait: 2200 },
-      { to: '[data-f="syd"]', fx: .6, fy: .7, label: 'back to zerho', click: true, act: true, wait: 2200 },
-      { at: { x: .82, y: .52 }, label: 'review', wait: 2600 }
+      { at: { x: .48, y: .31 }, label: 'Review', wait: 3200 },
+      { to: '[data-f="dash"]', fx: .6, fy: .7, label: 'Open dashboard', click: true, act: true, wait: 2400 },
+      { to: '.frame', fx: .82, fy: .3, label: 'Key metrics', wait: 2200 },
+      { to: '[data-f="bot"]', fx: .6, fy: .7, label: 'Open assistant', click: true, act: true, wait: 2400 },
+      { to: '.frame', fx: .3, fy: .75, label: 'German input', wait: 2200 },
+      { to: '[data-f="syd"]', fx: .6, fy: .7, label: 'Back to zerho', click: true, act: true, wait: 2200 },
+      { at: { x: .5, y: .32 }, label: 'Review', wait: 2600 }
     ]);
     actor('ext', [
-      { at: { x: .24, y: .34 }, label: '/extract', wait: 2200 },
-      { to: '.hero .sub', fx: .5, fy: .55, label: '/extract', wait: 2000 },
-      { to: '.avail2', fx: .6, fy: .7, label: 'hiring?', wait: 2000 },
-      { to: '#heroLi', fx: .7, fy: .7, label: 'connect on LinkedIn', click: true, wait: 2200 },
-      { to: '.hero .cta .btn.p', fx: .25, fy: .75, label: 'start here', click: true, wait: 2000 },
-      { at: { x: .25, y: .36 }, label: '/extract', wait: 2600 }
+      { at: { x: .34, y: .04 }, label: 'Data', wait: 2200 },
+      { to: '.hero .sub', fx: .5, fy: .55, label: 'Data', wait: 2000 },
+      { to: '.avail2', fx: .6, fy: .7, label: 'Available now', wait: 2000 },
+      { to: '#heroLi', fx: .7, fy: .7, label: 'LinkedIn profile', click: true, wait: 2200 },
+      { to: '.hero .cta .btn.p', fx: .25, fy: .75, label: 'View projects', click: true, wait: 2000 },
+      { at: { x: .36, y: .05 }, label: 'Data', wait: 2600 }
     ]);
     actor('adhi', [
-      { at: { x: .05, y: .1 }, label: 'Adhi', wait: 1400 },
-      { to: hot(0), fx: .5, fy: .7, label: 'I use this', wait: 2200 },
-      { to: hot(1), fx: .5, fy: .7, label: 'and this', wait: 2200 },
-      { at: { x: .06, y: .12 }, label: 'Adhi', wait: 1800 }
+      { at: { x: .05, y: .1 }, label: 'Adhithyaraj', wait: 1400 },
+      { to: hot(0), fx: .5, fy: .7, label: 'Applied in projects', wait: 2200 },
+      { to: hot(1), fx: .5, fy: .7, label: 'Applied in projects', wait: 2200 },
+      { at: { x: .06, y: .12 }, label: 'Adhithyaraj', wait: 1800 }
     ]);
     actor('rec', [
-      { at: { x: .92, y: .86 }, label: 'recruiter', wait: 2600 },
-      { to: hot(2), fx: .6, fy: .75, label: 'need this', click: true, wait: 2200 },
-      { to: '.more', fx: .8, fy: .7, label: 'see the code', click: true, wait: 2200 },
-      { at: { x: .9, y: .84 }, label: 'recruiter', wait: 2000 }
+      { at: { x: .82, y: .84 }, label: 'Recruiter', wait: 2600 },
+      { to: hot(2), fx: .6, fy: .75, label: 'Relevant skill', click: true, wait: 2200 },
+      { to: '.more', fx: .8, fy: .7, label: 'View code', click: true, wait: 2200 },
+      { at: { x: .8, y: .82 }, label: 'Recruiter', wait: 2000 }
     ]);
     actor('you', [
-      { at: { x: .14, y: .2 }, label: 'you', wait: 1600 },
-      { to: '#closeHire', fx: .72, fy: .72, label: 'click here →', click: true, wait: 2600 },
-      { at: { x: .84, y: .26 }, label: 'you', wait: 1800 },
-      { to: '#closeHire', fx: .3, fy: .8, label: 'hire me!', click: true, wait: 2600 },
-      { at: { x: .16, y: .7 }, label: 'you', wait: 1600 }
+      { at: { x: .14, y: .2 }, label: 'You', wait: 1600 },
+      { to: '#closeHire', fx: .72, fy: .72, label: 'Get in touch', click: true, wait: 2600 },
+      { at: { x: .84, y: .26 }, label: 'You', wait: 1800 },
+      { to: '#closeHire', fx: .3, fy: .8, label: 'Hire me', click: true, wait: 2600 },
+      { at: { x: .16, y: .7 }, label: 'You', wait: 1600 }
     ]);
   });
 
@@ -1090,9 +1186,10 @@ shap.plots.beeswarm(shap_values)`,
     const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
     const uR = gl.getUniformLocation(pr, 'r'), uT = gl.getUniformLocation(pr, 't'), uL = gl.getUniformLocation(pr, 'L');
     let visible = true, running = false;
-    const resize = () => { const d = Math.min(devicePixelRatio || 1, 1.5); cv.width = cv.clientWidth * d; cv.height = cv.clientHeight * d; gl.viewport(0, 0, cv.width, cv.height); };
+    const resize = () => { const d = 1; cv.width = cv.clientWidth * d; cv.height = cv.clientHeight * d; gl.viewport(0, 0, cv.width, cv.height); };
     const draw = ms => { gl.uniform2f(uR, cv.width, cv.height); gl.uniform1f(uT, ms / 1000); gl.uniform1f(uL, root.dataset.theme === 'light' ? 1 : 0); gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); };
-    const loop = ms => { draw(ms); if (visible) requestAnimationFrame(loop); else running = false; };
+    let lastF = 0;
+    const loop = ms => { if (ms - lastF > 32) { draw(ms); lastF = ms; } if (visible) requestAnimationFrame(loop); else running = false; };
     const start = () => { if (!running && !reduce) { running = true; requestAnimationFrame(loop); } };
     const vio = new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) start(); }); vio.observe(cv);
     const ro = new ResizeObserver(() => { resize(); if (reduce) draw(8000); }); ro.observe(cv);
